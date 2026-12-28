@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ảnh món 2 dạng vector drawable thay cho file jpg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="120" android:viewportHeight="120">
+    <path android:fillColor="#2E933C" android:pathData="M0,0h120v120h-120z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M60,60 m-38,0 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0" />
+    <path android:fillColor="#8FD694" android:pathData="M60,60 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+</vector>
